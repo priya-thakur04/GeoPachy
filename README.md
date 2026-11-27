@@ -1,4 +1,4 @@
-# 🐘 Project Elephant: Geospatial & Behavioral Intelligence Workspace
+# 🐘 Project GeoPachy: Geospatial & Behavioral Intelligence Workspace
 
 An interactive, high-performance data science and unsupervised machine learning workspace tracking African Elephants (*Loxodonta africana*) across Etosha National Park, Namibia. This system transforms over **2.9 million rows** of raw GPS telemetry logs into a live, reactive diagnostic dashboard analyzing home ranges, seasonal migration trends, and core behavioral hotspots.
 
